@@ -35,7 +35,10 @@
  ;; If you edit it by hand, you could mess it up, so be careful.
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
- '(custom-safe-themes
+
+
+
+'(custom-safe-themes
    '("0325a6b5eea7e5febae709dab35ec8648908af12cf2d2b569bedc8da0a3a81c1"
      default))
  '(package-selected-packages '(doom-themes exec-path-from-shell)))
@@ -114,3 +117,5 @@
         lsp-headerline-breadcrumb-mode nil)) ;; I don't like the symbols on the header a-la-vscode, remove this if you like them.
 
 (load-file "~/.emacs.d/config/general.el")
+(load-file "~/.emacs.d/config/evil.el")
+(load-file "~/.emacs.d/config/speedbar.el")
