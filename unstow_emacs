@@ -1,2 +1,2 @@
 #! /bin/zsh
-stow -t ~/.emacs.d -D .emacs.d
+stow -t ~/.emacs.d -D emacs

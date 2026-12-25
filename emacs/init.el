@@ -112,3 +112,5 @@
   :config
   (setq lsp-prefer-flymake nil ;; Flymake is outdated
         lsp-headerline-breadcrumb-mode nil)) ;; I don't like the symbols on the header a-la-vscode, remove this if you like them.
+
+(load-file "~/.emacs.d/config/general.el")
